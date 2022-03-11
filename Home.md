@@ -1,1 +1,10 @@
-Welcome to the symmetrical-journey wiki!
+## Welcome to the Symmetrical-Journey wiki!
+
+### Meet the Team!
+
+**Nikki**
+
+**Van**
+
+**Macey**
+
