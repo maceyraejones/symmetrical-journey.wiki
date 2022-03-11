@@ -46,10 +46,7 @@ Creators: Van, Nikki, & Macey
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
-## View:
-
-            
-![User_Interface](https://user-images.githubusercontent.com/54637063/135650567-9f4e2e9a-a940-44fa-988f-e0c5d37444a6.jpeg)
+## View:            
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
