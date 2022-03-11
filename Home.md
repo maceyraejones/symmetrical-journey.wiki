@@ -3,11 +3,14 @@
 ### Meet the Team!
 
 **Nikki** 
-[Nikki's Personal GitHub](https://github.com/nikkisteww)
+
+> [Nikki's Personal GitHub](https://github.com/nikkisteww)
 
 **Van**
-[Van's Personal GitHub](https://github.com/vanpham2000)
+
+> [Van's Personal GitHub](https://github.com/vanpham2000)
 
 **Macey**
-[Macey's Personal GitHub](https://github.com/maceyraejones)
+
+> [Macey's Personal GitHub](https://github.com/maceyraejones)
 
