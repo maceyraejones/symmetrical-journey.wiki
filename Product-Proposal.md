@@ -18,65 +18,65 @@ Creators: Van, Nikki, & Macey
 
 ---
 
-## Main Idea:
+## Main Idea
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
-## Overview:
+## Overview
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
-## Background:
+## Background
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
 
-## Objectives:
+## Objectives
 1. 
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
-## Scope:
+## Scope
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
-## Development:
+## Development
 
 ### Architecture
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
-## View:            
+## View           
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
-## Development Schedule:
+## Development Schedule
 
 Task             |       Due Date
 ------------     |     -------------
-Team Product Repository        | 23 Sep 2021
-Product Proposal               | 5 Oct 2021
-Product Backlog                | 5 Oct 2021
-Sprint 1 Backlog               | 5 Oct 2021
-Development Product Ownership  | 8 Oct 2021
-Sprint 1 Product               | 21 Oct 2021
-Sprint 1 Reflection            | 21 Oct 2021
-Sprint 2 Backlog               | 26 Oct 2021
-Sprint 2 Product               | 11 Nov 2021
-Sprint 2 Reflection            | 11 Nov 2021
-Product Presentation           | 23 Nov 2021
-Product Deployment             | 30 Nov 2021
-Development Product Reflection | 4 Dec 2021
+Team Product Repository        |
+Product Proposal               | 
+Product Backlog                | 
+Sprint 1 Backlog               | 
+Development Product Ownership  | 
+Sprint 1 Product               | 
+Sprint 1 Reflection            | 
+Sprint 2 Backlog               | 
+Sprint 2 Product               | 
+Sprint 2 Reflection            | 
+Product Presentation           | 
+Product Deployment             | 
+Development Product Reflection | 
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
-## Opportunities and challenges:
+## Opportunities and challenges
 
 ## Minimum Acceptance Criteria
 - [ ] 
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
-## Conclusions:
+## Conclusions
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
