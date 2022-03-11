@@ -3,7 +3,7 @@
 Creators: Van, Nikki, & Macey
 
 ## Table of contents
-* [Main idea](#Main-Idea)
+* [Main Idea](#Main-Idea)
 * [Overview](#Overview)
 * [Background](#Background)
 * [Objectives](#Objectives)
