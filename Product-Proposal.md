@@ -73,7 +73,7 @@ Development Product Reflection |
 ## Opportunities and challenges
 
 ## Minimum Acceptance Criteria
-- [ ] 
+- [ ] Hello
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
