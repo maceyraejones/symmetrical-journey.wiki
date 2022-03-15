@@ -7,7 +7,7 @@ _Symmetrical-Journey_
 
 ### Team Product
 
-_E-Commerce Website_ 💸 
+_Website for Selling Crypto_ 💸 
 
 ### Team Communication
 
