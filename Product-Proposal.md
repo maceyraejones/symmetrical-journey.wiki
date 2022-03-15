@@ -2,7 +2,7 @@
 #  E-Commerce Application 
 Creators: Van, Nikki, & Macey
 
-## Table of contents
+## Table of Contents
 * [Main Idea](#Main-Idea)
 * [Overview](#Overview)
 * [Objectives](#Objectives)
@@ -22,14 +22,16 @@ Wanna sell stuff online? Of course you do! By using an E-commerce application yo
 
 ## Overview
 
-Out with the old...
+Out with the **old**...
 
-*insert photos of craigslist and other e-commerce sites
+![craigs](https://uxbert.com/wp-content/uploads/2017/04/Craigslist-Step-2-414x210.jpg)
 
-In with the new...
+![thumbnail_IMG_4419](https://user-images.githubusercontent.com/89227313/158428755-d8e91252-5324-4067-a08a-d5013974fa9d.jpg)
 
-*insert good concept photos 
 
+In with the **new**...
+
+![](https://gillde.com/wp-content/uploads/2020/06/User-Interface-Design-Inspiration36-5.png)
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
