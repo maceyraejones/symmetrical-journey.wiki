@@ -1,16 +1,58 @@
-## Welcome to the Symmetrical-Journey wiki!
 
-### Meet the Team!
+#  Meet the Team!
 
-**Nikki** 
+### Team Name: 
 
-> [Nikki's Personal GitHub](https://github.com/nikkisteww)
+_Symmetrical-Journey_ 
 
-**Van**
+### Team Product:
+
+_E-Commerce Website_ 💸 
+
+### Team Communication:
+
+_Our team will use a group message over our phones to communicate and stay up to date on the project. For working on the project we will maintain frequent in-person meetings and Zoom meetings to ensure our understanding of the project._
+
+## Team Members:
+
+### Nikki
+
+Nikki enjoys...
+
+She plans on...
+
+![IMG_4414](https://user-images.githubusercontent.com/89227313/158410223-044cef99-3c62-4eff-a43f-653dc7aed992.jpg)
+
+**Schedule:** Available on 
+
+> [Nikki's Personal Github](https://github.com/nikkisteww)
+
+
+
+### Van
+
+Van enjoys...
+
+She plans on...
+
+![thumbnail_IMG_4413](https://user-images.githubusercontent.com/89227313/158410097-eb6cbdd2-bdf7-4202-b4dd-1ed067a33e2e.jpg)
+
+
+**Schedule:** Available on 
+
 
 > [Van's Personal GitHub](https://github.com/vanpham2000)
 
-**Macey**
+
+### Macey
+
+Macey enjoys petting dogs (Ollie pictured below is not my dog, but he is still a good guy), cooking (but not well), gardening (also not very good at), and reading classic books (just so she can tell people she has read the classics). 🧷  
+
+She plans on attending law school after graduating. She is going to live in Birmingham and go to Samford. 🐞 
+
+![IMG_4415](https://user-images.githubusercontent.com/89227313/158409968-06c95456-115b-4adc-9e5e-7b32f83570d5.jpg)
+
+**Schedule:** Available on 
 
 > [Macey's Personal GitHub](https://github.com/maceyraejones)
 
