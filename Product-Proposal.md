@@ -44,7 +44,14 @@ In with the **new**...
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
 ## Development
-Node, Express, React, Mongoose
+_Node_
+
+_Express_
+
+_React_
+
+_Mongoose_
+
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
