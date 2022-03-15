@@ -1,19 +1,19 @@
 
 #  Meet the Team!
 
-### Team Name: 
+### Team Name
 
 _Symmetrical-Journey_ 
 
-### Team Product:
+### Team Product
 
 _E-Commerce Website_ 💸 
 
-### Team Communication:
+### Team Communication
 
 _Our team will use a group message over our phones to communicate and stay up to date on the project. For working on the project we will maintain frequent in-person meetings and Zoom meetings to ensure our understanding of the project._
 
-## Team Members:
+## Team Members
 
 ### Nikki
 
