@@ -1,5 +1,5 @@
 
-#  E-Commerce Application 
+#  CryptoManiac 
 Creators: Van, Nikki, & Macey
 
 ## Table of Contents
@@ -15,26 +15,19 @@ Creators: Van, Nikki, & Macey
 
 ## Main Idea
 
-Wanna sell stuff online? Of course you do! By using an E-commerce application you can sell stuff quick and easy. _But_ most E-commerce apps are so outdated and complicated to use. Why is there not an application for selling items made simple? We are creating an app that is so simple, your grandmother could use it! 👵 
+
 
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
 ## Overview
 
-Out with the **old**...
+_Inspiration:_
 
-![craigs](https://uxbert.com/wp-content/uploads/2017/04/Craigslist-Step-2-414x210.jpg)
-
-![thumbnail_IMG_4419](https://user-images.githubusercontent.com/89227313/158428755-d8e91252-5324-4067-a08a-d5013974fa9d.jpg)
-
-
-In with the **new**...
-
-![](https://gillde.com/wp-content/uploads/2020/06/User-Interface-Design-Inspiration36-5.png)
+![](https://cdn.dribbble.com/users/1697847/screenshots/11867698/media/826cad5e9eee5f6811323552c28ef433.png)
+![](https://user-images.githubusercontent.com/89227313/158476726-2dbc51c7-0f4d-4eea-9468-b03285515502.png)
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
-
 
 ## Objectives
 1. Frontend
@@ -69,13 +62,9 @@ Presentation     |      April 21/26     |
 
 ## Minimum Acceptance Criteria
 - [ ] User goes to website
-- [ ] User picks product to buy
-- [ ] User picks amount of product to buy
-- [ ] User goes to cart
+- [ ] User logs in
+- [ ] Select crypto wanted
+- [ ] Choose amount of crypto
 - [ ] User checks out
-
-<a href="#Table-of-contents"><p align="right">Return to the top</p></a>
-
-## Conclusions
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
