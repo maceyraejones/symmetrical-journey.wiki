@@ -37,11 +37,14 @@ In with the **new**...
 
 
 ## Objectives
-1. 
+1. Frontend
+1. Database
+1. Backend
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
 ## Development
+Node, Express, React, Mongoose
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
@@ -49,25 +52,20 @@ In with the **new**...
 
 Task             |       Due Date
 ------------     |     -------------
-Team Product Repository        |
-Product Proposal               | 
-Product Backlog                | 
-Sprint 1 Backlog               | 
-Development Product Ownership  | 
-Sprint 1 Product               | 
-Sprint 1 Reflection            | 
-Sprint 2 Backlog               | 
-Sprint 2 Product               | 
-Sprint 2 Reflection            | 
-Product Presentation           | 
-Product Deployment             | 
-Development Product Reflection | 
+Product Proposal |       March 15       |
+Product Demo     |       March 24       | 
+Sprint Backlog   |         April 7      | 
+Presentation     |          ?           | 
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
 
 ## Minimum Acceptance Criteria
-- [ ] Hello
+- [ ] User goes to website
+- [ ] User picks product to buy
+- [ ] User picks amount of product to buy
+- [ ] User goes to cart
+- [ ] User checks out
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
