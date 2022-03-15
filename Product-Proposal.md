@@ -1,18 +1,13 @@
 
-#  Retail Application 
+#  E-Commerce Application 
 Creators: Van, Nikki, & Macey
 
 ## Table of contents
 * [Main Idea](#Main-Idea)
 * [Overview](#Overview)
-* [Background](#Background)
 * [Objectives](#Objectives)
-* [Scope](#Scope)
 * [Development](#Development)
-   * [Architecture](#Architecture) 
-   * [View](#View)
-* [Development Schedule](#Development-Schedule)
-* [Opportunities and challenges](#Opportunities-and-challenges)
+* [Schedule](#Schedule)
 * [Minimum Acceptance Criteria](#Minimum-Acceptance-Criteria)
 * [Conclusions](#Conclusions)
 
@@ -20,13 +15,21 @@ Creators: Van, Nikki, & Macey
 
 ## Main Idea
 
+Wanna sell stuff online? Of course you do! By using an E-commerce application you can sell stuff quick and easy. _But_ most E-commerce apps are so outdated and complicated to use. Why is there not an application for selling items made simple? We are creating an app that is so simple, your grandmother could use it! 👵 
+
+
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
 ## Overview
 
-<a href="#Table-of-contents"><p align="right">Return to the top</p></a>
+Out with the old...
 
-## Background
+*insert photos of craigslist and other e-commerce sites
+
+In with the new...
+
+*insert good concept photos 
+
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
@@ -36,21 +39,11 @@ Creators: Van, Nikki, & Macey
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
-## Scope
-
-<a href="#Table-of-contents"><p align="right">Return to the top</p></a>
-
 ## Development
 
-### Architecture
-
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
-## View           
-
-<a href="#Table-of-contents"><p align="right">Return to the top</p></a>
-
-## Development Schedule
+## Schedule
 
 Task             |       Due Date
 ------------     |     -------------
@@ -70,7 +63,6 @@ Development Product Reflection |
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
-## Opportunities and challenges
 
 ## Minimum Acceptance Criteria
 - [ ] Hello
