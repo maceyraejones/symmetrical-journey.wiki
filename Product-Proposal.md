@@ -61,8 +61,8 @@ Task             |       Due Date
 ------------     |     -------------
 Product Proposal |       March 15       |
 Product Demo     |       March 24       | 
-Sprint Backlog   |         April 7      | 
-Presentation     |          ?           | 
+Sprint Backlog   |        April 7       | 
+Presentation     |      April 21/26     | 
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
