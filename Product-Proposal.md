@@ -30,20 +30,17 @@ _Inspiration:_
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
 ## Objectives
-1. Frontend
-1. Database
-1. Backend
+1. Develop a simple frontend with an easy user interface
+1. Connect a database that encapsulates the data needed from the frontend
+1. Create a backend that contains all the functionality to process that data from the database
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
 ## Development
-_Node_
 
-_Express_
+Our idea is to create a functioning application that works with a MERN stack. To do this, we will use `NodeJS`, `ReactJS`, and `Express` for the frontend and backend development. This will capture the data needed. We will use `Mongoose` for the database. This will process said data. 
 
-_React_
-
-_Mongoose_
+Our method for developing is `Scrum`. We will do short iterations and test the application after each iteration. Once testing, we can decide what needs to be debugged and refactored. 
 
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
