@@ -17,13 +17,12 @@ _Our team will use a group message over our phones to communicate and stay up to
 
 ### Nikki
 
-Nikki enjoys...
+Nikki enjoys going to the beach. 🌴 
 
-She plans on...
+She plans on running for president in 2036 with a mission to stop global warming. 🎏 
 
 ![IMG_4414](https://user-images.githubusercontent.com/89227313/158410223-044cef99-3c62-4eff-a43f-653dc7aed992.jpg)
 
-**Schedule:** Available on 
 
 > [Nikki's Personal Github](https://github.com/nikkisteww)
 
@@ -31,14 +30,12 @@ She plans on...
 
 ### Van
 
-Van enjoys...
+Van enjoys drinking coffee and coding. ☕ 
 
-She plans on...
+She plans on advocating for world peace after graduating and getting a Nobel Peace Prize. 🌍 
 
 ![thumbnail_IMG_4413](https://user-images.githubusercontent.com/89227313/158410097-eb6cbdd2-bdf7-4202-b4dd-1ed067a33e2e.jpg)
 
-
-**Schedule:** Available on 
 
 
 > [Van's Personal GitHub](https://github.com/vanpham2000)
@@ -52,7 +49,6 @@ She plans on attending law school after graduating. She is going to live in Birm
 
 ![IMG_4415](https://user-images.githubusercontent.com/89227313/158409968-06c95456-115b-4adc-9e5e-7b32f83570d5.jpg)
 
-**Schedule:** Available on 
 
 > [Macey's Personal GitHub](https://github.com/maceyraejones)
 
