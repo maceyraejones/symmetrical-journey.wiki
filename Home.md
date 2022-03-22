@@ -19,7 +19,7 @@ _Our team will use a group message over our phones to communicate and stay up to
 
 Nikki enjoys going to the beach. 🌴 
 
-She plans on running for president in 2036 with a mission to legalize weed. 🎏 
+She plans on running for president in 2036. 🎏 
 
 ![IMG_4414](https://user-images.githubusercontent.com/89227313/158410223-044cef99-3c62-4eff-a43f-653dc7aed992.jpg)
 
