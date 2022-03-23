@@ -14,6 +14,9 @@ Creators: Van, Nikki, & Macey
 
 ## Main Idea
 
+Our group is creating an application to make adopting animals for the shelter simple and user-friendly. When you go view local animal shelter or humane society's websites, they are outdated and difficult to navigate. 
+
+Our goal is to take the old interface and make it modern. Everyone knows about the dating app Tinder. It uses swiping in order to match you with a person. Our application will take this same idea but use it with adopting animals. You will swipe left on animals you aren't interested in and swipe right when you find that perfect match! :feet: 
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
