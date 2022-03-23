@@ -7,7 +7,7 @@ _Symmetrical-Journey_
 
 ### Team Product
 
-_Website for Selling Crypto_ 💸 
+_Animal Shelter Tinder_ 💸 
 
 ### Team Communication
 
