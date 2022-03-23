@@ -7,7 +7,7 @@ _Symmetrical-Journey_
 
 ### Team Product
 
-_Animal Shelter Tinder_ 💸 
+_Animal Shelter Tinder_ :dog: 
 
 ### Team Communication
 
