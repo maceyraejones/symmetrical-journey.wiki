@@ -21,6 +21,18 @@ Creators: Van, Nikki, & Macey
 
 _Inspiration:_
 
+This is a local animal shelter's website. We hope to revamp this with a better user interface.
+
+![image](https://user-images.githubusercontent.com/89227313/159723941-c442f2bc-8cef-4748-a342-4ff63b58ff02.jpg)
+
+
+This is Tinder's interface. We will draw from this the swiping feature and the changing images. The same function of swiping right will "like" the pet, swiping left will skip them.
+
+![](https://techcrunch.com/wp-content/uploads/2017/07/comps.png)
+
+Combining these ideas would look something like this:
+
+![](https://cdn.dribbble.com/users/4536274/screenshots/14332310/media/267bfef26a765194a2f4ee9b98d19a6e.png?compress=1&resize=1200x900&vertical=top)
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
