@@ -36,10 +36,6 @@ Combining these ideas would look something like this:
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
 
-## Objectives
-1. 
-<a href="#Table-of-contents"><p align="right">Return to the top</p></a>
-
 ## Development
 
 Our idea is to create a functioning application that works with a MERN stack. To do this, we will use `NodeJS`, `ReactJS`, and `Express` for the frontend and backend development. This will capture the data needed. We will use `Mongoose` for the database. This will process said data. 
@@ -62,7 +58,11 @@ Presentation     |      April 21/26     |
 
 
 ## Minimum Acceptance Criteria
+- [ ] User logs in
 - [ ] User goes to website
-- [ ] 
+- [ ] User swipes through different animals, swiping left
+- [ ] When user has picked the animal, they swipe right
+- [ ] User views more information on animal
+- [ ] User checks out
 
 <a href="#Table-of-contents"><p align="right">Return to the top</p></a>
